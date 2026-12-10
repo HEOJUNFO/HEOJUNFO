@@ -8,5 +8,4 @@
 
   <a href="https://clipy.online/contributors/HEOJUNFO"><img src="https://img.shields.io/badge/Clipy-Open--Source%20Contributor-000000?style=flat-square" alt="Clipy Open-Source Contributor certificate (CLIPY-OSS-672)"></a>
 
-  <sub>Card based on <a href="https://github.com/AhmadHassan-BTed/AhmadHassan-BTed">AhmadHassan-BTed</a></sub>
 </div>
