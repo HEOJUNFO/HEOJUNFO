@@ -6,5 +6,7 @@
 
   <a href="https://ghfind.com/u/heojunfo?ref=badge"><picture><source media="(prefers-color-scheme: dark)" srcset="https://ghfind.com/api/card/heojunfo?theme=dark&variant=contrib&qr=1"><img src="https://ghfind.com/api/card/heojunfo?theme=light&variant=contrib&qr=1" alt="HEOJUNFO on GitHub Roast: open source contributions" width="600"></picture></a>
 
+  <a href="https://clipy.online/contributors/HEOJUNFO"><img src="https://img.shields.io/badge/Clipy-Open--Source%20Contributor-000000?style=flat-square" alt="Clipy Open-Source Contributor certificate (CLIPY-OSS-672)"></a>
+
   <sub>Card based on <a href="https://github.com/AhmadHassan-BTed/AhmadHassan-BTed">AhmadHassan-BTed</a></sub>
 </div>
